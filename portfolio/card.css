@@ -1,0 +1,45 @@
+:root{color-scheme:dark;--card-width: min(100%, 38rem)}
+*{box-sizing:border-box}
+body{margin:0;padding:1rem .75rem;color:#f4f1ed;background:#0b0e10;font:1rem/1.35 system-ui,sans-serif}
+main,.controls{width:var(--card-width);margin-inline:auto}
+.sheet{position:relative;overflow:hidden;border-radius:.45rem;background:#121619;box-shadow:0 12px 45px #0008;margin-bottom:.75rem}
+.sheet img{display:block;width:100%;height:auto}
+.sheet a{position:absolute;border-radius:.15rem}
+.sheet a:hover,.sheet a:focus-visible{outline:2px solid #ffad75;outline-offset:1px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+.controls:not([hidden]){display:grid;grid-template-columns:44px 1fr auto 44px;gap:.45rem;align-items:center}
+button,summary{min-height:44px;padding:.45rem .65rem;background:#1d252a;border:1px solid #3b494f;border-radius:.4rem;color:inherit;font:inherit;cursor:pointer}
+button{font-size:1.35rem}
+button:disabled{opacity:.42;cursor:default}
+summary{display:list-item;padding-top:.68rem}
+output{color:#d4cbbe;white-space:nowrap}
+details{position:relative}
+details ol{position:absolute;z-index:2;bottom:calc(100% + .55rem);left:0;width:min(17rem,72vw);padding:.55rem .7rem .55rem 2rem;margin:0;border:1px solid #3b494f;border-radius:.5rem;background:#1d252a;box-shadow:0 8px 26px #0009}
+details a{display:block;padding:.42rem .2rem;color:inherit;text-decoration:none}
+details a:hover,details a:focus-visible{color:#ffad75}
+@media(max-width:600px){:root{--card-width:min(100%,38rem)}body{padding:.5rem .4rem}.sheet{margin-bottom:.55rem}}
+@media print{body{padding:0;background:#fff}.controls{display:none!important}.sheet{box-shadow:none}}
+
+body{padding-bottom:4rem}
+.sheet{scroll-margin-top:.75rem}
+.controls{position:fixed;z-index:3;bottom:.6rem;right:max(.65rem, calc((100vw - 38rem)/2));width:auto}
+.controls:not([hidden]){display:block}
+.controls details ol{left:auto;right:0}
+.controls summary{background:#1d252a;box-shadow:0 4px 20px #0009}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.rating-badge {
+    position: absolute;
+    top: 77.1971%;
+    left: 10.0840%;
+    width: 25.2101%;
+    aspect-ratio: 3 / 1;
+    overflow: hidden;
+}
+
+.rating-badge iframe {
+    display: block;
+    border: 0;
+    transform: scale(var(--badge-scale, 1));
+    transform-origin: top left;
+}
